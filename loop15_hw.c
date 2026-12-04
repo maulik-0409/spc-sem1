@@ -1,0 +1,1 @@
+// display this gp - 100,50,25.. upto n terms

@@ -1,0 +1,1 @@
+ //print all odd number from 1 to 100 diff line homework

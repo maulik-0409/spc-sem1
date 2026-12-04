@@ -1,0 +1,1 @@
+//print the table of n .here n is a integer which user will input
